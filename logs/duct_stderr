@@ -1,0 +1,48 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:21:07,913 [    INFO] Validating 19 files
+2026-12-13 04:21:22,056 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:22,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:22,776 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:22,809 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:23,693 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:23,827 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:23,968 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:24,048 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:21:51,790 [    INFO] [1/19] sub-Fig3-Bi5-18/sub-Fig3-Bi5-18_ses-BPAE-bipolar-5pulses_image.nwb: OK
+2026-12-13 04:21:53,665 [    INFO] [2/19] sub-Fig3-Bi15-09/sub-Fig3-Bi15-09_ses-BPAE-bipolar-15pulses_image.nwb: OK
+2026-12-13 04:21:54,162 [    INFO] [3/19] sub-Fig3-Uni5-07/sub-Fig3-Uni5-07_ses-BPAE-unipolar-5pulses_image.nwb: OK
+2026-12-13 04:21:54,559 [    INFO] [4/19] sub-Fig3-Uni10-08/sub-Fig3-Uni10-08_ses-BPAE-unipolar-10pulses_image.nwb: OK
+2026-12-13 04:21:55,041 [    INFO] [5/19] sub-Fig3-Uni15-09/sub-Fig3-Uni15-09_ses-BPAE-unipolar-15pulses_image.nwb: OK
+2026-12-13 04:21:55,062 [    INFO] [6/19] sub-Fig3-Bi5-10/sub-Fig3-Bi5-10_ses-BPAE-bipolar-5pulses_image.nwb: OK
+2026-12-13 04:21:55,173 [    INFO] [7/19] sub-Fig3-Bi15-13/sub-Fig3-Bi15-13_ses-BPAE-bipolar-15pulses_image.nwb: OK
+2026-12-13 04:21:55,301 [    INFO] [8/19] sub-Fig3-Uni15-05/sub-Fig3-Uni15-05_ses-BPAE-unipolar-15pulses_image.nwb: OK
+2026-12-13 04:22:26,152 [    INFO] [9/19] sub-Fig3-Bi5-12/sub-Fig3-Bi5-12_ses-BPAE-bipolar-5pulses_image.nwb: OK
+2026-12-13 04:22:27,769 [    INFO] [10/19] sub-Fig3-Uni10-02/sub-Fig3-Uni10-02_ses-BPAE-unipolar-10pulses_image.nwb: OK
+2026-12-13 04:22:29,416 [    INFO] [11/19] sub-Fig3-Bi10-08/sub-Fig3-Bi10-08_ses-BPAE-bipolar-10pulses_image.nwb: OK
+2026-12-13 04:22:29,591 [    INFO] [12/19] sub-Fig3-Uni5-06/sub-Fig3-Uni5-06_ses-BPAE-unipolar-5pulses_image.nwb: OK
+2026-12-13 04:22:29,732 [    INFO] [13/19] sub-Fig3-Uni10-04/sub-Fig3-Uni10-04_ses-BPAE-unipolar-10pulses_image.nwb: OK
+2026-12-13 04:22:30,322 [    INFO] [14/19] sub-Fig3-Bi5-13/sub-Fig3-Bi5-13_ses-BPAE-bipolar-5pulses_image.nwb: OK
+2026-12-13 04:22:32,015 [    INFO] [15/19] sub-Fig3-Bi5-06/sub-Fig3-Bi5-06_ses-BPAE-bipolar-5pulses_image.nwb: OK
+2026-12-13 04:22:32,148 [    INFO] [16/19] sub-Fig3-Bi15-07/sub-Fig3-Bi15-07_ses-BPAE-bipolar-15pulses_image.nwb: OK
+2026-12-13 04:23:01,097 [    INFO] [17/19] sub-Fig3-Uni15-01/sub-Fig3-Uni15-01_ses-BPAE-unipolar-15pulses_image.nwb: OK
+2026-12-13 04:23:04,002 [    INFO] [18/19] sub-Fig3-Uni5-03/sub-Fig3-Uni5-03_ses-BPAE-unipolar-5pulses_image.nwb: OK
+2026-12-13 04:23:05,421 [    INFO] [19/19] sub-Fig3-Uni10-14/sub-Fig3-Uni10-14_ses-BPAE-unipolar-10pulses_image.nwb: OK
+2026-12-13 04:23:06,530 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 19
+By severity:
+  INFO: 19
+By validator:
+  dandi: 19
+By standard:
+  DANDI-LAYOUT: 19
+2026-12-13 04:23:06,530 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.21.05Z-4143.log
+2026-12-13 04:23:07,372 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.23.07Z-10223.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
